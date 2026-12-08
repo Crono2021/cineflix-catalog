@@ -3835,6 +3835,11 @@
     "year": null
   },
   {
+    "title": "A La Hora Señalada",
+    "search_title": "A La Hora Señalada",
+    "year": null
+  },
+  {
     "title": "A la Intemperie (2023)",
     "search_title": "A la Intemperie",
     "year": 2023
@@ -6492,6 +6497,12 @@
     "year": null
   },
   {
+    "title": "Ali G: Kién es yo? (2026)",
+    "search_title": "Ali G: Kién es yo?",
+    "year": 2026,
+    "tmdb_id": 1727734
+  },
+  {
     "title": "Aliados (2016)",
     "search_title": "Aliados",
     "year": 2016
@@ -6885,6 +6896,12 @@
     "title": "Allelujah (2022)",
     "search_title": "Allelujah",
     "year": 2022
+  },
+  {
+    "title": "Allen (2026)",
+    "search_title": "Allen",
+    "year": 2026,
+    "tmdb_id": 1518204
   },
   {
     "title": "allo de hierro (1987)",
@@ -9483,6 +9500,11 @@
     "year": 1966
   },
   {
+    "title": "ARAC ATTACK",
+    "search_title": "ARAC ATTACK",
+    "year": null
+  },
+  {
     "title": "ARAC ATTACK 2002",
     "search_title": "ARAC ATTACK 2002",
     "year": null
@@ -10388,6 +10410,12 @@
     "year": 1995
   },
   {
+    "title": "Asesino en serio (2002)",
+    "search_title": "Asesino en serio",
+    "year": 2002,
+    "tmdb_id": 44149
+  },
+  {
     "title": "ASESINOS (2015)",
     "search_title": "ASESINOS",
     "year": 2015
@@ -11033,6 +11061,12 @@
     "year": 2020
   },
   {
+    "title": "Atrapada en las vacaciones (2026)",
+    "search_title": "Atrapada en las vacaciones",
+    "year": 2026,
+    "tmdb_id": 1588626
+  },
+  {
     "title": "atrapada navidad 2021",
     "search_title": "atrapada navidad 2021",
     "year": null
@@ -11524,6 +11558,12 @@
     "year": null
   },
   {
+    "title": "Avedon (2026)",
+    "search_title": "Avedon",
+    "year": 2026,
+    "tmdb_id": 1666787
+  },
+  {
     "title": "Avengement (2019)",
     "search_title": "Avengement",
     "year": 2019
@@ -11819,6 +11859,16 @@
     "year": null
   },
   {
+    "title": "Baby assassins 1",
+    "search_title": "Baby assassins 1",
+    "year": null
+  },
+  {
+    "title": "Baby assassins 2",
+    "search_title": "Baby assassins 2",
+    "year": null
+  },
+  {
     "title": "Baby Assassins 2 Babies (2023)",
     "search_title": "Baby Assassins 2 Babies",
     "year": 2023
@@ -11944,9 +11994,10 @@
     "year": null
   },
   {
-    "title": "Bad Apples 2025",
-    "search_title": "Bad Apples 2025",
-    "year": null
+    "title": "Bad Apples (2026)",
+    "search_title": "Bad Apples",
+    "year": 2026,
+    "tmdb_id": 1198654
   },
   {
     "title": "Bad Behaviour (2023)",
@@ -12522,6 +12573,12 @@
     "title": "Bananas (Woody Allen) 1971",
     "search_title": "Bananas (Woody Allen) 1971",
     "year": null
+  },
+  {
+    "title": "Band of Brothers: Legacy (2026)",
+    "search_title": "Band of Brothers: Legacy",
+    "year": 2026,
+    "tmdb_id": 1762506
   },
   {
     "title": "Banda aparte Bande a part 1964",
@@ -13740,13 +13797,14 @@
     "year": null
   },
   {
-    "title": "Betty Anne Waters Hilary Swank",
-    "search_title": "Betty Anne Waters Hilary Swank",
-    "year": null
+    "title": "Betty Anne Waters (2010)",
+    "search_title": "Betty Anne Waters",
+    "year": 2010,
+    "tmdb_id": 45094
   },
   {
-    "title": "Betty Anne Waters.",
-    "search_title": "Betty Anne Waters.",
+    "title": "Betty Anne Waters Hilary Swank",
+    "search_title": "Betty Anne Waters Hilary Swank",
     "year": null
   },
   {
@@ -14250,6 +14308,11 @@
     "year": 2021
   },
   {
+    "title": "Black Box - Vuelo 298 (2026)",
+    "search_title": "Black Box - Vuelo 298",
+    "year": 2026
+  },
+  {
     "title": "Black Box Boite noire 2021",
     "search_title": "Black Box Boite noire 2021",
     "year": null
@@ -14583,6 +14646,11 @@
     "title": "Blade Runner (1982)",
     "search_title": "Blade Runner",
     "year": 1982
+  },
+  {
+    "title": "Blade Runner - Apagón 2022 (2017)",
+    "search_title": "Blade Runner - Apagón 2022",
+    "year": 2017
   },
   {
     "title": "Blade Runner - Ridley Scott (1982)",
@@ -15485,6 +15553,12 @@
     "year": null
   },
   {
+    "title": "Boorman y el diablo (2026)",
+    "search_title": "Boorman y el diablo",
+    "year": 2026,
+    "tmdb_id": 1517111
+  },
+  {
     "title": "Borat (2006)",
     "search_title": "Borat",
     "year": 2006
@@ -16068,6 +16142,12 @@
     "title": "Bromates+cine",
     "search_title": "Bromates+cine",
     "year": null
+  },
+  {
+    "title": "Bronca Navidad (2026)",
+    "search_title": "Bronca Navidad",
+    "year": 2026,
+    "tmdb_id": 1611767
   },
   {
     "title": "Bronce (2016)",
@@ -17953,6 +18033,12 @@
     "title": "Caramelo (2025)",
     "search_title": "Caramelo",
     "year": 2025
+  },
+  {
+    "title": "Caramelo asesino (1999)",
+    "search_title": "Caramelo asesino",
+    "year": 1999,
+    "tmdb_id": 18892
   },
   {
     "title": "Carancho.",
@@ -20576,6 +20662,12 @@
     "year": null
   },
   {
+    "title": "Clayface (2026)",
+    "search_title": "Clayface",
+    "year": 2026,
+    "tmdb_id": 1400940
+  },
+  {
     "title": "Clean (2021)",
     "search_title": "Clean",
     "year": 2021
@@ -22476,6 +22568,12 @@
     "year": null
   },
   {
+    "title": "Contra el huracán (2026)",
+    "search_title": "Contra el huracán",
+    "year": 2026,
+    "tmdb_id": 1780005
+  },
+  {
     "title": "Contra todo riesgo (1984)",
     "search_title": "Contra todo riesgo",
     "year": 1984
@@ -23912,6 +24010,12 @@
     "year": null
   },
   {
+    "title": "Cuatro historias de deseo 3 (2026)",
+    "search_title": "Cuatro historias de deseo 3",
+    "year": 2026,
+    "tmdb_id": 1451944
+  },
+  {
     "title": "Cuatro Hombres.",
     "search_title": "Cuatro Hombres.",
     "year": null
@@ -24195,6 +24299,12 @@
     "title": "cuerda de presos 1956",
     "search_title": "cuerda de presos 1956",
     "year": null
+  },
+  {
+    "title": "Cuernos de espuma (1998)",
+    "search_title": "Cuernos de espuma",
+    "year": 1998,
+    "tmdb_id": 205970
   },
   {
     "title": "Cuerpo abierto (2022)",
@@ -27332,6 +27442,12 @@
     "year": null
   },
   {
+    "title": "Desprotexida: el crimen de Pazos (2026)",
+    "search_title": "Desprotexida: el crimen de Pazos",
+    "year": 2026,
+    "tmdb_id": 1794569
+  },
+  {
     "title": "Después de haber pasado 15 años en un estado similar al coma, la vampiro Selene descubre que tiene una hija de 14 años, mitad vampiro y mitad licántropo. Cuando consiga encontrarla, tendrá que evitar que Biocom cree una raza de super-licántropos.",
     "search_title": "Después de haber pasado 15 años en un estado similar al coma, la vampiro Selene descubre que tiene una hija de 14 años, mitad vampiro y mitad licántropo. Cuando consiga encontrarla, tendrá que evitar que Biocom cree una raza de super-licántropos.",
     "year": null
@@ -29243,6 +29359,12 @@
     "year": 1988
   },
   {
+    "title": "Dos días (2026)",
+    "search_title": "Dos días",
+    "year": 2026,
+    "tmdb_id": 1650814
+  },
+  {
     "title": "Dos días en el valle",
     "search_title": "Dos días en el valle",
     "year": null
@@ -29734,11 +29856,6 @@
     "year": 1995
   },
   {
-    "title": "dracula_principe_de_las_tinieblas_1966_BRRip_1080p.mp4",
-    "search_title": "dracula_principe_de_las_tinieblas_1966_BRRip_1080p.mp4",
-    "year": null
-  },
-  {
     "title": "Dragon (2011)",
     "search_title": "Dragon",
     "year": 2011
@@ -29814,9 +29931,10 @@
     "year": 2019
   },
   {
-    "title": "Dragón Rapide (1986)",
-    "search_title": "Dragón Rapide",
-    "year": 1986
+    "title": "Dragon Rapide (1986)",
+    "search_title": "Dragon Rapide",
+    "year": 1986,
+    "tmdb_id": 120162
   },
   {
     "title": "Dragon Tiger Gate (2006)",
@@ -31007,6 +31125,12 @@
     "title": "El amor no cuesta nada (2003)",
     "search_title": "El amor no cuesta nada",
     "year": 2003
+  },
+  {
+    "title": "El amor que permanece (2025)",
+    "search_title": "El amor que permanece",
+    "year": 2025,
+    "tmdb_id": 1258509
   },
   {
     "title": "EL AMOR TIENE DOS CARAS (1996)",
@@ -32320,6 +32444,12 @@
     "year": null
   },
   {
+    "title": "El camino del pequeño guerrero (2026)",
+    "search_title": "El camino del pequeño guerrero",
+    "year": 2026,
+    "tmdb_id": 1280115
+  },
+  {
     "title": "El camino del pino solitario (1936)",
     "search_title": "El camino del pino solitario",
     "year": 1936
@@ -33500,6 +33630,12 @@
     "year": 1987
   },
   {
+    "title": "El corazón del bosque (1979)",
+    "search_title": "El corazón del bosque",
+    "year": 1979,
+    "tmdb_id": 257021
+  },
+  {
     "title": "El Corazón del Cazador (2024)",
     "search_title": "El Corazón del Cazador",
     "year": 2024
@@ -34275,6 +34411,11 @@
     "year": 2024
   },
   {
+    "title": "El día que la Tierra explotó: Una película de los Looney Tunes (2024)",
+    "search_title": "El día que la Tierra explotó: Una película de los Looney Tunes",
+    "year": 2024
+  },
+  {
     "title": "El dia que me perdí-",
     "search_title": "El dia que me perdí-",
     "year": null
@@ -34403,6 +34544,12 @@
     "title": "El Diario De Greg En Navidad.",
     "search_title": "El Diario De Greg En Navidad.",
     "year": null
+  },
+  {
+    "title": "El diario de Greg en Navidad: Volando voy (2026)",
+    "search_title": "El diario de Greg en Navidad: Volando voy",
+    "year": 2026,
+    "tmdb_id": 1519780
   },
   {
     "title": "el diario de greg esto es el colmo 2025",
@@ -35565,6 +35712,12 @@
     "year": null
   },
   {
+    "title": "El final de la cuenta atrás (1980)",
+    "search_title": "El final de la cuenta atrás",
+    "year": 1980,
+    "tmdb_id": 8738
+  },
+  {
     "title": "El final de nuestros días Die Alone",
     "search_title": "El final de nuestros días Die Alone",
     "year": null
@@ -35775,9 +35928,10 @@
     "year": null
   },
   {
-    "title": "El Gato Con Botas El Último Deseo 2022",
-    "search_title": "El Gato Con Botas El Último Deseo 2022",
-    "year": null
+    "title": "El Gato con Botas: El último deseo (2022)",
+    "search_title": "El Gato con Botas: El último deseo",
+    "year": 2022,
+    "tmdb_id": 315162
   },
   {
     "title": "El gato de las nueve colas (1971)",
@@ -36153,12 +36307,8 @@
   {
     "title": "El Grinch (2018)",
     "search_title": "El Grinch",
-    "year": 2018
-  },
-  {
-    "title": "el grinch 2000",
-    "search_title": "el grinch 2000",
-    "year": null
+    "year": 2018,
+    "tmdb_id": 8871
   },
   {
     "title": "el grinch 2018",
@@ -37001,6 +37151,12 @@
     "year": 1974
   },
   {
+    "title": "El hombre tranquilo (1952)",
+    "search_title": "El hombre tranquilo",
+    "year": 1952,
+    "tmdb_id": 3109
+  },
+  {
     "title": "El honor de los Prizzi (1985)",
     "search_title": "El honor de los Prizzi",
     "year": 1985
@@ -37344,6 +37500,12 @@
     "title": "el intendente sansho 1954",
     "search_title": "el intendente sansho 1954",
     "year": null
+  },
+  {
+    "title": "El intercambio navideño (2026)",
+    "search_title": "El intercambio navideño",
+    "year": 2026,
+    "tmdb_id": 1757174
   },
   {
     "title": "El Intermediario (2025)",
@@ -38163,7 +38325,8 @@
   {
     "title": "El Maestro que prometió el mar",
     "search_title": "El Maestro que prometió el mar",
-    "year": null
+    "year": null,
+    "tmdb_id": 1024541
   },
   {
     "title": "El Magnifico Aventurero.",
@@ -38841,6 +39004,12 @@
     "year": 1987
   },
   {
+    "title": "El motín (2026)",
+    "search_title": "El motín",
+    "year": 2026,
+    "tmdb_id": 1288445
+  },
+  {
     "title": "El Muerto Cuenta Su Historia﻿ - 2016",
     "search_title": "El Muerto Cuenta Su Historia﻿ - 2016",
     "year": null
@@ -39041,6 +39210,12 @@
     "year": null
   },
   {
+    "title": "El niño (2026)",
+    "search_title": "El niño",
+    "year": 2026,
+    "tmdb_id": 1506401
+  },
+  {
     "title": "El niño con el pijama a Rayas (2008)",
     "search_title": "El niño con el pijama a Rayas",
     "year": 2008
@@ -39093,11 +39268,6 @@
   {
     "title": "El Niño Y El Tigre.MasQueCine",
     "search_title": "El Niño Y El Tigre.MasQueCine",
-    "year": null
-  },
-  {
-    "title": "El Niño.",
-    "search_title": "El Niño.",
     "year": null
   },
   {
@@ -40084,6 +40254,12 @@
     "title": "El precio de la pasión (1988)",
     "search_title": "El precio de la pasión",
     "year": 1988
+  },
+  {
+    "title": "El Precio de la Red (2026)",
+    "search_title": "El Precio de la Red",
+    "year": 2026,
+    "tmdb_id": 1281331
   },
   {
     "title": "El precio de la venganza (2022)",
@@ -42189,6 +42365,12 @@
     "title": "El Sol también es Una Estrella (2019)",
     "search_title": "El Sol también es Una Estrella",
     "year": 2019
+  },
+  {
+    "title": "El solterón domado (1980)",
+    "search_title": "El solterón domado",
+    "year": 1980,
+    "tmdb_id": 10986
   },
   {
     "title": "El soñador americano 20221080p 5 1 by ivi25",
@@ -44686,6 +44868,12 @@
     "year": null
   },
   {
+    "title": "En busca del saco mágico (2026)",
+    "search_title": "En busca del saco mágico",
+    "year": 2026,
+    "tmdb_id": 1137888
+  },
+  {
     "title": "EN BUSCA DEL VALLE ENCANTADO (1988)",
     "search_title": "EN BUSCA DEL VALLE ENCANTADO",
     "year": 1988
@@ -44744,6 +44932,12 @@
     "title": "En Cuerpo Y Alma.",
     "search_title": "En Cuerpo Y Alma.",
     "year": null
+  },
+  {
+    "title": "En directo (2026)",
+    "search_title": "En directo",
+    "year": 2026,
+    "tmdb_id": 1389172
   },
   {
     "title": "En el amor y en la guerra (1996)",
@@ -45637,6 +45831,12 @@
     "year": null
   },
   {
+    "title": "Engendro (2026)",
+    "search_title": "Engendro",
+    "year": 2026,
+    "tmdb_id": 964849
+  },
+  {
     "title": "Engendro mecánico (1977)",
     "search_title": "Engendro mecánico",
     "year": 1977
@@ -45650,6 +45850,12 @@
     "title": "Enigma (2001)",
     "search_title": "Enigma",
     "year": 2001
+  },
+  {
+    "title": "Enmienda XIV (2026)",
+    "search_title": "Enmienda XIV",
+    "year": 2026,
+    "tmdb_id": 1732479
   },
   {
     "title": "Ennio Doris, el mañana también existe (2024)",
@@ -45794,7 +46000,8 @@
   {
     "title": "Entre el amor y el juego (1999)",
     "search_title": "Entre el amor y el juego",
-    "year": 1999
+    "year": 1999,
+    "tmdb_id": 10390
   },
   {
     "title": "Entre el amor y el pecado (1947)",
@@ -46788,6 +46995,12 @@
     "year": null
   },
   {
+    "title": "Espoir - Sierra de Teruel (1940)",
+    "search_title": "Espoir - Sierra de Teruel",
+    "year": 1940,
+    "tmdb_id": 219924
+  },
+  {
     "title": "Esposa por sorpresa (1992)",
     "search_title": "Esposa por sorpresa",
     "year": 1992
@@ -46881,6 +47094,12 @@
     "title": "Esta que lo es...",
     "search_title": "Esta que lo es...",
     "year": null
+  },
+  {
+    "title": "Esta tierra es mía (1943)",
+    "search_title": "Esta tierra es mía",
+    "year": 1943,
+    "tmdb_id": 45220
   },
   {
     "title": "Estacion 3 ultrasecreto (1965)",
@@ -49273,9 +49492,10 @@
     "year": null
   },
   {
-    "title": "fort bravo 1953",
-    "search_title": "fort bravo 1953",
-    "year": null
+    "title": "Fort Bravo (1953)",
+    "search_title": "Fort Bravo",
+    "year": 1953,
+    "tmdb_id": 83099
   },
   {
     "title": "Fortaleza infernal (1992)",
@@ -51878,6 +52098,12 @@
     "year": null
   },
   {
+    "title": "Góspel de Navidad (2026)",
+    "search_title": "Góspel de Navidad",
+    "year": 2026,
+    "tmdb_id": 1559980
+  },
+  {
     "title": "Gothic (1986)",
     "search_title": "Gothic",
     "year": 1986
@@ -52426,6 +52652,12 @@
     "title": "Guapo Heredero Busca Esposa.",
     "search_title": "Guapo Heredero Busca Esposa.",
     "year": null
+  },
+  {
+    "title": "Guardaespaldas por navidad (2026)",
+    "search_title": "Guardaespaldas por navidad",
+    "year": 2026,
+    "tmdb_id": 1551025
   },
   {
     "title": "GUARDANDO LAS APARIENCIAS (2004)",
@@ -53853,6 +54085,12 @@
     "year": null
   },
   {
+    "title": "Heartland (2026)",
+    "search_title": "Heartland",
+    "year": 2026,
+    "tmdb_id": 1543469
+  },
+  {
     "title": "Heartstopper para siempre (2026)",
     "search_title": "Heartstopper para siempre",
     "year": 2026
@@ -55273,6 +55511,12 @@
     "year": null
   },
   {
+    "title": "Holiday Ever After: Un deseo de Navidad en Disney (2026)",
+    "search_title": "Holiday Ever After: Un deseo de Navidad en Disney",
+    "year": 2026,
+    "tmdb_id": 1594516
+  },
+  {
     "title": "holiday harmony 2022",
     "search_title": "holiday harmony 2022",
     "year": null
@@ -55431,6 +55675,12 @@
     "title": "Hombres violentos Rudolph Maté, 1955",
     "search_title": "Hombres violentos Rudolph Maté, 1955",
     "year": null
+  },
+  {
+    "title": "Hombres, mujeres y niños (2014)",
+    "search_title": "Hombres, mujeres y niños",
+    "year": 2014,
+    "tmdb_id": 243684
   },
   {
     "title": "Hombres_De_Guerra_Long_Gone_Heroes_2024_Cast_2_0_Brrip_.mp4",
@@ -55769,6 +56019,12 @@
     "year": null
   },
   {
+    "title": "Hostiles (2017)",
+    "search_title": "Hostiles",
+    "year": 2017,
+    "tmdb_id": 384680
+  },
+  {
     "title": "Hot Rods To Hell 1967",
     "search_title": "Hot Rods To Hell 1967",
     "year": null
@@ -55787,6 +56043,12 @@
     "title": "Hot Shots. (1991)",
     "search_title": "Hot Shots.",
     "year": 1991
+  },
+  {
+    "title": "Hot Wheels ¡A correr!: El ataque del T-Rex (2026)",
+    "search_title": "Hot Wheels ¡A correr!: El ataque del T-Rex",
+    "year": 2026,
+    "tmdb_id": 1802674
   },
   {
     "title": "Hotel Artemis HD -",
@@ -57104,6 +57366,12 @@
     "title": "Infierno bajo el agua (2019)",
     "search_title": "Infierno bajo el agua",
     "year": 2019
+  },
+  {
+    "title": "Infierno bajo las aguas (1959)",
+    "search_title": "Infierno bajo las aguas",
+    "year": 1959,
+    "tmdb_id": 18146
   },
   {
     "title": "Infierno Blanco (1998)",
@@ -59704,6 +59972,12 @@
     "title": "Juego de Roles (2024)",
     "search_title": "Juego de Roles",
     "year": 2024
+  },
+  {
+    "title": "Juego de traiciones (2026)",
+    "search_title": "Juego de traiciones",
+    "year": 2026,
+    "tmdb_id": 1480574
   },
   {
     "title": "Juego de Tronos Conquista y rebelion",
@@ -63692,6 +63966,12 @@
     "year": 1974
   },
   {
+    "title": "La copia perfecta (2026)",
+    "search_title": "La copia perfecta",
+    "year": 2026,
+    "tmdb_id": 1376415
+  },
+  {
     "title": "La Cordillera.",
     "search_title": "La Cordillera.",
     "year": null
@@ -65582,6 +65862,12 @@
     "year": 1989
   },
   {
+    "title": "La guerra de papá (1977)",
+    "search_title": "La guerra de papá",
+    "year": 1977,
+    "tmdb_id": 185508
+  },
+  {
     "title": "La guerra del chip (2006)",
     "search_title": "La guerra del chip",
     "year": 2006
@@ -66920,7 +67206,8 @@
   {
     "title": "La lengua de las mariposas (1999)",
     "search_title": "La lengua de las mariposas",
-    "year": 1999
+    "year": 1999,
+    "tmdb_id": 31023
   },
   {
     "title": "La letra con sangre entra (2024)",
@@ -67243,6 +67530,12 @@
     "year": null
   },
   {
+    "title": "La lista de Mr. Malcolm (2022)",
+    "search_title": "La lista de Mr. Malcolm",
+    "year": 2022,
+    "tmdb_id": 716532
+  },
+  {
     "title": "La lista de Schindler (1993)",
     "search_title": "La lista de Schindler",
     "year": 1993
@@ -67380,7 +67673,8 @@
   {
     "title": "La luz del fin del mundo (2019)",
     "search_title": "La luz del fin del mundo",
-    "year": 2019
+    "year": 2019,
+    "tmdb_id": 90974
   },
   {
     "title": "La luz que agoniza / Gaslight / Luz de gas - HD (cast.-720p)",
@@ -68758,6 +69052,12 @@
     "year": null
   },
   {
+    "title": "La Navidad de Charlie Brown (1965)",
+    "search_title": "La Navidad de Charlie Brown",
+    "year": 1965,
+    "tmdb_id": 13187
+  },
+  {
     "title": "La Navidad de La Familia Muppet",
     "search_title": "La Navidad de La Familia Muppet",
     "year": null
@@ -69125,7 +69425,8 @@
   {
     "title": "La noche más larga (1991)",
     "search_title": "La noche más larga",
-    "year": 1991
+    "year": 1991,
+    "tmdb_id": 102685
   },
   {
     "title": "La Noche más oscura (2012)",
@@ -69176,6 +69477,11 @@
     "title": "La noche y el momento 1995",
     "search_title": "La noche y el momento 1995",
     "year": null
+  },
+  {
+    "title": "La Nochebuena es mi Condena (2020)",
+    "search_title": "La Nochebuena es mi Condena",
+    "year": 2020
   },
   {
     "title": "LA NOCHEBUENA ES MI CONDENA. 2020",
@@ -69843,6 +70149,12 @@
     "year": null
   },
   {
+    "title": "La plaza del diamante (1982)",
+    "search_title": "La plaza del diamante",
+    "year": 1982,
+    "tmdb_id": 304739
+  },
+  {
     "title": "La portentosa vida del padre Vicente (1978)",
     "search_title": "La portentosa vida del padre Vicente",
     "year": 1978
@@ -70281,6 +70593,12 @@
     "title": "La Raiz Del Mal Spanish D Rip DivX by River nosologore net",
     "search_title": "La Raiz Del Mal Spanish D Rip DivX by River nosologore net",
     "year": null
+  },
+  {
+    "title": "La razón de estar contigo: Una Navidad perfecta (2026)",
+    "search_title": "La razón de estar contigo: Una Navidad perfecta",
+    "year": 2026,
+    "tmdb_id": 1570488
   },
   {
     "title": "La rebelión (2019)",
@@ -70856,6 +71174,12 @@
     "title": "La siesta 1976",
     "search_title": "La siesta 1976",
     "year": null
+  },
+  {
+    "title": "La silla (2026)",
+    "search_title": "La silla",
+    "year": 2026,
+    "tmdb_id": 1480613
   },
   {
     "title": "La Silla De Fernando.",
@@ -71600,7 +71924,8 @@
   {
     "title": "La trinchera infinita (2019)",
     "search_title": "La trinchera infinita",
-    "year": 2019
+    "year": 2019,
+    "tmdb_id": 542928
   },
   {
     "title": "La triple muerte del tercer personaje (1982)",
@@ -71746,6 +72071,12 @@
     "title": "LA ÚLTIMA FORTALEZA (2001)",
     "search_title": "LA ÚLTIMA FORTALEZA",
     "year": 2001
+  },
+  {
+    "title": "La última gran escalada: El K2 en invierno (2026)",
+    "search_title": "La última gran escalada: El K2 en invierno",
+    "year": 2026,
+    "tmdb_id": 1596303
   },
   {
     "title": "La Ultima Gran Estrella",
@@ -71981,6 +72312,12 @@
     "title": "La venganza de Jane (2016)",
     "search_title": "La venganza de Jane",
     "year": 2016
+  },
+  {
+    "title": "La venganza de Kalevala (2026)",
+    "search_title": "La venganza de Kalevala",
+    "year": 2026,
+    "tmdb_id": 1016024
   },
   {
     "title": "La venganza de la Pantera rosa (Castellano) Comedia (1978)",
@@ -72575,7 +72912,8 @@
   {
     "title": "La voz dormida (2011)",
     "search_title": "La voz dormida",
-    "year": 2011
+    "year": 2011,
+    "tmdb_id": 79745
   },
   {
     "title": "La Voz Humana.",
@@ -73176,7 +73514,8 @@
   {
     "title": "Las 13 rosas (2007)",
     "search_title": "Las 13 rosas",
-    "year": 2007
+    "year": 2007,
+    "tmdb_id": 27605
   },
   {
     "title": "Las 13 rosas 2007",
@@ -73344,6 +73683,11 @@
     "year": 2014
   },
   {
+    "title": "Las aventuras de Pinocho",
+    "search_title": "Las aventuras de Pinocho",
+    "year": null
+  },
+  {
     "title": "Las aventuras de Priscilla, reina del desierto (1994)",
     "search_title": "Las aventuras de Priscilla, reina del desierto",
     "year": 1994
@@ -73404,9 +73748,10 @@
     "year": null
   },
   {
-    "title": "Las Bicicletas Son Para El Verano.",
-    "search_title": "Las Bicicletas Son Para El Verano.",
-    "year": null
+    "title": "Las bicicletas son para el verano (1984)",
+    "search_title": "Las bicicletas son para el verano",
+    "year": 1984,
+    "tmdb_id": 82265
   },
   {
     "title": "Las Brujas (2020)",
@@ -73702,6 +74047,12 @@
     "title": "Las Diabolicas - 1996",
     "search_title": "Las Diabolicas - 1996",
     "year": null
+  },
+  {
+    "title": "Las disculpas de Vicentina (2026)",
+    "search_title": "Las disculpas de Vicentina",
+    "year": 2026,
+    "tmdb_id": 1307474
   },
   {
     "title": "Las doce pruebas de Astérix (1976)",
@@ -74057,6 +74408,12 @@
     "title": "Las Locuras de Dick y Jane (2005)",
     "search_title": "Las Locuras de Dick y Jane",
     "year": 2005
+  },
+  {
+    "title": "Las locuras de mi novia feminista (2026)",
+    "search_title": "Las locuras de mi novia feminista",
+    "year": 2026,
+    "tmdb_id": 1591961
   },
   {
     "title": "Las locuras de Parchís (1982)",
@@ -74586,12 +74943,8 @@
   {
     "title": "Last Christmas (2019)",
     "search_title": "Last Christmas",
-    "year": 2019
-  },
-  {
-    "title": "last christmas 2019",
-    "search_title": "last christmas 2019",
-    "year": null
+    "year": 2019,
+    "tmdb_id": 549053
   },
   {
     "title": "Last Christmas: Otra Oportunidad para Amar (2019)",
@@ -76069,6 +76422,12 @@
     "year": null
   },
   {
+    "title": "Lo carga el diablo (2024)",
+    "search_title": "Lo carga el diablo",
+    "year": 2024,
+    "tmdb_id": 1271589
+  },
+  {
     "title": "Lo dejamos acá (Terapia bien hecha) (2026)",
     "search_title": "Lo dejamos acá (Terapia bien hecha)",
     "year": 2026
@@ -76957,6 +77316,12 @@
     "title": "LOS AÑOS MAS BELLOS DE UNA VIDA (2019)",
     "search_title": "LOS AÑOS MAS BELLOS DE UNA VIDA",
     "year": 2019
+  },
+  {
+    "title": "Los años oscuros (1992)",
+    "search_title": "Los años oscuros",
+    "year": 1992,
+    "tmdb_id": 581789
   },
   {
     "title": "Los apuros de Sally (1950)",
@@ -80296,7 +80661,8 @@
   {
     "title": "Los visitantes (1993)",
     "search_title": "Los visitantes",
-    "year": 1993
+    "year": 1993,
+    "tmdb_id": 102699
   },
   {
     "title": "LOS VISITANTES (NO NACIERON AYER) (1993)",
@@ -81029,6 +81395,12 @@
     "year": null
   },
   {
+    "title": "Madden (2026)",
+    "search_title": "Madden",
+    "year": 2026,
+    "tmdb_id": 1131943
+  },
+  {
     "title": "Made in America (1993)",
     "search_title": "Made in America",
     "year": 1993
@@ -81152,6 +81524,12 @@
     "title": "Mafia.",
     "search_title": "Mafia.",
     "year": null
+  },
+  {
+    "title": "Magallanes (2025)",
+    "search_title": "Magallanes",
+    "year": 2025,
+    "tmdb_id": 975335
   },
   {
     "title": "Magazine Dreams",
@@ -81312,6 +81690,11 @@
     "title": "Makinavaja, el último choriso(1992)",
     "search_title": "Makinavaja, el último choriso",
     "year": 1992
+  },
+  {
+    "title": "MAKING LA BOLA NEGRA (2026)",
+    "search_title": "MAKING LA BOLA NEGRA",
+    "year": 2026
   },
   {
     "title": "MAKTUB (2011)",
@@ -81536,7 +81919,8 @@
   {
     "title": "Malditos Bastardos (2009)",
     "search_title": "Malditos Bastardos",
-    "year": 2009
+    "year": 2009,
+    "tmdb_id": 16869
   },
   {
     "title": "Malditos Bastardos (Quentin Tarantino) 2009",
@@ -82349,6 +82733,12 @@
     "year": null
   },
   {
+    "title": "Marcos: Otro mundo es posible (2026)",
+    "search_title": "Marcos: Otro mundo es posible",
+    "year": 2026,
+    "tmdb_id": 1841173
+  },
+  {
     "title": "Mare nostrum (1948)",
     "search_title": "Mare nostrum",
     "year": 1948
@@ -82387,6 +82777,12 @@
     "title": "Margaux (Castellano) Terror/Thriller/Slasher (2022)",
     "search_title": "Margaux Terror/Thriller/Slasher",
     "year": 2022
+  },
+  {
+    "title": "Margin Call (2011)",
+    "search_title": "Margin Call",
+    "year": 2011,
+    "tmdb_id": 50839
   },
   {
     "title": "Margrete, reina del norte (2021)",
@@ -83649,6 +84045,12 @@
     "year": 2022
   },
   {
+    "title": "ME ESTAFARON_ (2026)",
+    "search_title": "ME ESTAFARON_",
+    "year": 2026,
+    "tmdb_id": 1771323
+  },
+  {
     "title": "Me gustan las pelis (2022)",
     "search_title": "Me gustan las pelis",
     "year": 2022
@@ -84790,6 +85192,12 @@
     "year": null
   },
   {
+    "title": "Mi mejor amiga (2026)",
+    "search_title": "Mi mejor amiga",
+    "year": 2026,
+    "tmdb_id": 1257147
+  },
+  {
     "title": "Mi Mejor Amigo, Mi Hijo A todos mis amigos de la tierra 1972",
     "search_title": "Mi Mejor Amigo, Mi Hijo A todos mis amigos de la tierra 1972",
     "year": null
@@ -85228,6 +85636,11 @@
     "title": "Mickey Mouse y su cerebro en apuros (1995)",
     "search_title": "Mickey Mouse y su cerebro en apuros",
     "year": 1995
+  },
+  {
+    "title": "Mickey Solo en casa (2026)",
+    "search_title": "Mickey Solo en casa",
+    "year": 2026
   },
   {
     "title": "Mickey y las dos brujas (2021)",
@@ -86340,6 +86753,11 @@
     "year": 2023
   },
   {
+    "title": "Mission Santa: Yoyo To The Rescue (2025)",
+    "search_title": "Mission Santa: Yoyo To The Rescue",
+    "year": 2025
+  },
+  {
     "title": "missionary man",
     "search_title": "missionary man",
     "year": null
@@ -87165,6 +87583,16 @@
     "year": null
   },
   {
+    "title": "Mortadelo y Filemón 1",
+    "search_title": "Mortadelo y Filemón 1",
+    "year": null
+  },
+  {
+    "title": "Mortadelo y Filemón 2",
+    "search_title": "Mortadelo y Filemón 2",
+    "year": null
+  },
+  {
     "title": "Mortadelo y Filemón contra Jimmy el Cachondo",
     "search_title": "Mortadelo y Filemón contra Jimmy el Cachondo",
     "year": null
@@ -87238,6 +87666,12 @@
     "title": "Moscas",
     "search_title": "Moscas",
     "year": null
+  },
+  {
+    "title": "Mosquito Bowl: Un partido en plena guerra (2026)",
+    "search_title": "Mosquito Bowl: Un partido en plena guerra",
+    "year": 2026,
+    "tmdb_id": 1458300
   },
   {
     "title": "Mosquito Der Schänder-1977",
@@ -87323,6 +87757,12 @@
     "title": "Motin Riot (1969)",
     "search_title": "Motin Riot",
     "year": 1969
+  },
+  {
+    "title": "Motor City (2026)",
+    "search_title": "Motor City",
+    "year": 2026,
+    "tmdb_id": 87513
   },
   {
     "title": "Moulin Rouge (2001)",
@@ -89137,7 +89577,8 @@
   {
     "title": "Naza (2026)",
     "search_title": "Naza",
-    "year": 2026
+    "year": 2026,
+    "tmdb_id": 1755291
   },
   {
     "title": "Nazarin (Luis Bunñuel) 1959",
@@ -90205,6 +90646,12 @@
     "year": null
   },
   {
+    "title": "No nos rendimos (2026)",
+    "search_title": "No nos rendimos",
+    "year": 2026,
+    "tmdb_id": 1616687
+  },
+  {
     "title": "No Other Land (2024)",
     "search_title": "No Other Land",
     "year": 2024
@@ -90615,6 +91062,12 @@
     "year": 1991
   },
   {
+    "title": "Noche fatídica (2026)",
+    "search_title": "Noche fatídica",
+    "year": 2026,
+    "tmdb_id": 1453407
+  },
+  {
     "title": "Noche infernal",
     "search_title": "Noche infernal",
     "year": null
@@ -90713,6 +91166,12 @@
     "title": "Nocturna Side A The Great Old Man's Night 2021",
     "search_title": "Nocturna Side A The Great Old Man's Night 2021",
     "year": null
+  },
+  {
+    "title": "Nocturna, una aventura mágica (2007)",
+    "search_title": "Nocturna, una aventura mágica",
+    "year": 2007,
+    "tmdb_id": 26700
   },
   {
     "title": "Nocturnal (2025)",
@@ -93847,6 +94306,11 @@
     "year": null
   },
   {
+    "title": "Paradise Kiss",
+    "search_title": "Paradise Kiss",
+    "year": null
+  },
+  {
     "title": "Paradise Now (2005)",
     "search_title": "Paradise Now",
     "year": 2005
@@ -94667,9 +95131,10 @@
     "year": null
   },
   {
-    "title": "Pena De Muerte.",
-    "search_title": "Pena De Muerte.",
-    "year": null
+    "title": "Pena de muerte (1995)",
+    "search_title": "Pena de muerte",
+    "year": 1995,
+    "tmdb_id": 687
   },
   {
     "title": "PENANCE LANE (2020)",
@@ -94820,6 +95285,12 @@
     "title": "Pequeño pero Matón (2006)",
     "search_title": "Pequeño pero Matón",
     "year": 2006
+  },
+  {
+    "title": "Pequeños calvarios (2025)",
+    "search_title": "Pequeños calvarios",
+    "year": 2025,
+    "tmdb_id": 1187298
   },
   {
     "title": "Pequeños detalles (2021)",
@@ -95061,6 +95532,12 @@
     "title": "Perfectos desconocidos 2017",
     "search_title": "Perfectos desconocidos 2017",
     "year": null
+  },
+  {
+    "title": "Perfectos mentirosos (2026)",
+    "search_title": "Perfectos mentirosos",
+    "year": 2026,
+    "tmdb_id": 1568060
   },
   {
     "title": "Performance (1970",
@@ -95761,6 +96238,11 @@
     "title": "Pinceladas de amor (2024)",
     "search_title": "Pinceladas de amor",
     "year": 2024
+  },
+  {
+    "title": "Pinceladas de Navidad (2022)",
+    "search_title": "Pinceladas de Navidad",
+    "year": 2022
   },
   {
     "title": "pinceladas navidad 2022",
@@ -96995,12 +97477,8 @@
   {
     "title": "Por un puñado de dólares (1964)",
     "search_title": "Por un puñado de dólares",
-    "year": 1964
-  },
-  {
-    "title": "por un punado de dolares 1964",
-    "search_title": "por un punado de dolares 1964",
-    "year": null
+    "year": 1964,
+    "tmdb_id": 391
   },
   {
     "title": "Por unos dólares mas. Año:1965",
@@ -97326,6 +97804,12 @@
     "title": "Predestination 2014",
     "search_title": "Predestination 2014",
     "year": null
+  },
+  {
+    "title": "Predicadore$ mediáticos (2026)",
+    "search_title": "Predicadore$ mediáticos",
+    "year": 2026,
+    "tmdb_id": 1791730
   },
   {
     "title": "Prega il morto e ammazza il vivo Giuseppe Vari, 1971",
@@ -98736,6 +99220,12 @@
     "title": "Quasi",
     "search_title": "Quasi",
     "year": null
+  },
+  {
+    "title": "Quasimodo, el alma de París (2026)",
+    "search_title": "Quasimodo, el alma de París",
+    "year": 2026,
+    "tmdb_id": 1480665
   },
   {
     "title": "Qué asco de vida (1991)",
@@ -101824,6 +102314,12 @@
     "year": null
   },
   {
+    "title": "Rob Lowe: El marginado (2026)",
+    "search_title": "Rob Lowe: El marginado",
+    "year": 2026,
+    "tmdb_id": 1802703
+  },
+  {
     "title": "Rob Peace (2024)",
     "search_title": "Rob Peace",
     "year": 2024
@@ -103281,7 +103777,8 @@
   {
     "title": "Salvador (Puig Antich) (2006)",
     "search_title": "Salvador (Puig Antich)",
-    "year": 2006
+    "year": 2006,
+    "tmdb_id": 1896
   },
   {
     "title": "Salvador - Oliver Stone (1986)",
@@ -104429,6 +104926,12 @@
     "year": 2002
   },
   {
+    "title": "Secretos (2026)",
+    "search_title": "Secretos",
+    "year": 2026,
+    "tmdb_id": 1616675
+  },
+  {
     "title": "Secretos De Alcoba 1977",
     "search_title": "Secretos De Alcoba 1977",
     "year": null
@@ -104936,7 +105439,8 @@
   {
     "title": "Sentido y sensibilidad (1995)",
     "search_title": "Sentido y sensibilidad",
-    "year": 1995
+    "year": 1995,
+    "tmdb_id": 1503762
   },
   {
     "title": "Sentimental (2020)",
@@ -105292,6 +105796,12 @@
     "title": "Shakespeare in Love",
     "search_title": "Shakespeare in Love",
     "year": null
+  },
+  {
+    "title": "Shalako (1968)",
+    "search_title": "Shalako",
+    "year": 1968,
+    "tmdb_id": 39209
   },
   {
     "title": "Shaman 2025",
@@ -106054,6 +106564,12 @@
     "year": 1934
   },
   {
+    "title": "Siendo Heumann (2026)",
+    "search_title": "Siendo Heumann",
+    "year": 2026,
+    "tmdb_id": 1050981
+  },
+  {
     "title": "Siéntete Sexy ( Pensati Sexy-2024",
     "search_title": "Siéntete Sexy ( Pensati Sexy-2024",
     "year": null
@@ -106127,6 +106643,12 @@
     "title": "Siete muertos en el ojo del Gato (Castellano) Terror (1973)",
     "search_title": "Siete muertos en el ojo del Gato Terror",
     "year": 1973
+  },
+  {
+    "title": "Siete mujeres (1965)",
+    "search_title": "Siete mujeres",
+    "year": 1965,
+    "tmdb_id": 68692
   },
   {
     "title": "Siete mujeres John Ford 1966",
@@ -106261,7 +106783,8 @@
   {
     "title": "Silencio roto (2001)",
     "search_title": "Silencio roto",
-    "year": 2001
+    "year": 2001,
+    "tmdb_id": 115504
   },
   {
     "title": "Silencio.",
@@ -107864,6 +108387,12 @@
     "year": null
   },
   {
+    "title": "Soldados de Salamina (2003)",
+    "search_title": "Soldados de Salamina",
+    "year": 2003,
+    "tmdb_id": 38086
+  },
+  {
     "title": "Soldier (1998)",
     "search_title": "Soldier",
     "year": 1998
@@ -108648,6 +109177,11 @@
     "title": "soul 2020",
     "search_title": "soul 2020",
     "year": null
+  },
+  {
+    "title": "Soul Plane (2004)",
+    "search_title": "Soul Plane",
+    "year": 2004
   },
   {
     "title": "Soul's code by trvss",
@@ -110224,7 +110758,8 @@
   {
     "title": "Street Fighter",
     "search_title": "Street Fighter",
-    "year": null
+    "year": null,
+    "tmdb_id": 1153576
   },
   {
     "title": "street fighter assassins fist the movie 2014",
@@ -110670,6 +111205,12 @@
     "title": "Sunod 2019",
     "search_title": "Sunod 2019",
     "year": null
+  },
+  {
+    "title": "Sunrise: El último amanecer (2026)",
+    "search_title": "Sunrise: El último amanecer",
+    "year": 2026,
+    "tmdb_id": 1516698
   },
   {
     "title": "Sunshine (2007)",
@@ -114133,6 +114674,12 @@
     "year": null
   },
   {
+    "title": "The Gallerist (2026)",
+    "search_title": "The Gallerist",
+    "year": 2026,
+    "tmdb_id": 1379537
+  },
+  {
     "title": "THE GAME (1997)",
     "search_title": "THE GAME",
     "year": 1997
@@ -115684,6 +116231,11 @@
     "year": null
   },
   {
+    "title": "The Shadow's Edge - 2025",
+    "search_title": "The Shadow's Edge - 2025",
+    "year": null
+  },
+  {
     "title": "the shortcut",
     "search_title": "the shortcut",
     "year": null
@@ -116670,6 +117222,12 @@
     "year": 2003
   },
   {
+    "title": "Tiempo de victoria (2026)",
+    "search_title": "Tiempo de victoria",
+    "year": 2026,
+    "tmdb_id": 1318413
+  },
+  {
     "title": "Tiempo después (2018)",
     "search_title": "Tiempo después",
     "year": 2018
@@ -116745,6 +117303,12 @@
     "year": null
   },
   {
+    "title": "Tierra de ángeles (2004)",
+    "search_title": "Tierra de ángeles",
+    "year": 2004,
+    "tmdb_id": 464
+  },
+  {
     "title": "Tierra de audaces (1939)",
     "search_title": "Tierra de audaces",
     "year": 1939
@@ -116817,7 +117381,8 @@
   {
     "title": "Tierra y Libertad (1995)",
     "search_title": "Tierra y Libertad",
-    "year": 1995
+    "year": 1995,
+    "tmdb_id": 38884
   },
   {
     "title": "Tierra y libertad 1995",
@@ -120257,6 +120822,12 @@
     "year": 2021
   },
   {
+    "title": "Un amor posible (2026)",
+    "search_title": "Un amor posible",
+    "year": 2026,
+    "tmdb_id": 1483525
+  },
+  {
     "title": "Un Amor Prohibido - Suite Francesa (2014)",
     "search_title": "Un Amor Prohibido - Suite Francesa",
     "year": 2014
@@ -120367,6 +120938,12 @@
     "year": null
   },
   {
+    "title": "Un banco en el parque (1999)",
+    "search_title": "Un banco en el parque",
+    "year": 1999,
+    "tmdb_id": 449108
+  },
+  {
     "title": "Un blanco fácil (2022",
     "search_title": "Un blanco fácil (2022",
     "year": null
@@ -120380,6 +120957,12 @@
     "title": "Un Botin De 500.000 Dolares (1974)",
     "search_title": "Un Botin De 500.000 Dolares",
     "year": 1974
+  },
+  {
+    "title": "Un buen abogado (2026)",
+    "search_title": "Un buen abogado",
+    "year": 2026,
+    "tmdb_id": 1616419
   },
   {
     "title": "Un buen año (2006)",
@@ -120559,7 +121142,8 @@
   {
     "title": "Un cuento de Navidad (1984)",
     "search_title": "Un cuento de Navidad",
-    "year": 1984
+    "year": 1984,
+    "tmdb_id": 49110
   },
   {
     "title": "Un cuento de pescadores 2024",
@@ -120705,6 +121289,12 @@
     "title": "Un día y medio (2023)",
     "search_title": "Un día y medio",
     "year": 2023
+  },
+  {
+    "title": "Un diamante al rojo vivo (1972)",
+    "search_title": "Un diamante al rojo vivo",
+    "year": 1972,
+    "tmdb_id": 46059
   },
   {
     "title": "un dickens vacaciones 2021",
@@ -121004,7 +121594,8 @@
   {
     "title": "Un hijo (2026)",
     "search_title": "Un hijo",
-    "year": 2026
+    "year": 2026,
+    "tmdb_id": 1396368
   },
   {
     "title": "Un hijo a cualquier precio 2022",
@@ -121185,6 +121776,12 @@
     "title": "Un invierno en la playa (2013)",
     "search_title": "Un invierno en la playa",
     "year": 2013
+  },
+  {
+    "title": "Un italiano en Noruega (2016)",
+    "search_title": "Un italiano en Noruega",
+    "year": 2016,
+    "tmdb_id": 374416
   },
   {
     "title": "Un juego de tres (2025)",
@@ -121791,6 +122388,12 @@
     "title": "Un Pliegue En El Tiempo Spanish English Subs HD by",
     "search_title": "Un Pliegue En El Tiempo Spanish English Subs HD by",
     "year": null
+  },
+  {
+    "title": "Un poco de compañía antes de morir (2026)",
+    "search_title": "Un poco de compañía antes de morir",
+    "year": 2026,
+    "tmdb_id": 1654940
   },
   {
     "title": "Un poeta (2025)",
@@ -123514,11 +124117,6 @@
     "year": 2016
   },
   {
-    "title": "Una_Navidad_Ex_Cepcional_A_Merry_Little_Ex_Mas_2025_Cast_5_1_Webdl.mp4",
-    "search_title": "Una_Navidad_Ex_Cepcional_A_Merry_Little_Ex_Mas_2025_Cast_5_1_Webdl.mp4",
-    "year": null
-  },
-  {
     "title": "Una_Navidad_Mágica_A_Christmas_Of_Wonders_2024_WEBRip_Latino_Exploradoresp2p.mp4",
     "search_title": "Una_Navidad_Mágica_A_Christmas_Of_Wonders_2024_WEBRip_Latino_Exploradoresp2p.mp4",
     "year": null
@@ -124661,7 +125259,8 @@
   {
     "title": "Vengadores: Endgame (2019)",
     "search_title": "Vengadores: Endgame",
-    "year": 2019
+    "year": 2019,
+    "tmdb_id": 299534
   },
   {
     "title": "Vengadores: Infinity War (2018)",
@@ -126599,6 +127198,12 @@
     "year": 2002
   },
   {
+    "title": "Whalefall (2026)",
+    "search_title": "Whalefall",
+    "year": 2026,
+    "tmdb_id": 1255833
+  },
+  {
     "title": "What Josiah Saw 2021",
     "search_title": "What Josiah Saw 2021",
     "year": null
@@ -128436,7 +129041,8 @@
   {
     "title": "¡Ay, Carmela! (1990)",
     "search_title": "¡Ay, Carmela!",
-    "year": 1990
+    "year": 1990,
+    "tmdb_id": 41806
   },
   {
     "title": "¡Caigan las rosas blancas! (2025)",
@@ -128554,6 +129160,12 @@
     "year": 2004
   },
   {
+    "title": "¡Peligro! Menores sueltos (2006)",
+    "search_title": "¡Peligro! Menores sueltos",
+    "year": 2006,
+    "tmdb_id": 18147
+  },
+  {
     "title": "¡Peligro! Menores sueltos+cine",
     "search_title": "¡Peligro! Menores sueltos+cine",
     "year": null
@@ -128567,6 +129179,12 @@
     "title": "¡Porque lo digo yo! (2007)",
     "search_title": "¡Porque lo digo yo!",
     "year": 2007
+  },
+  {
+    "title": "¡Qué duro es el amor! (2021)",
+    "search_title": "¡Qué duro es el amor!",
+    "year": 2021,
+    "tmdb_id": 734265
   },
   {
     "title": "¡Qué muerto de novio! (1993)",
@@ -128937,6 +129555,12 @@
     "title": "¿Quién la ha visto morir? (Castellano) Terror/Thriller/Crimen (1972)",
     "search_title": "¿Quién la ha visto morir? Terror/Thriller/Crimen",
     "year": 1972
+  },
+  {
+    "title": "¿Quién mató a la viuda del banquero? (2026)",
+    "search_title": "¿Quién mató a la viuda del banquero?",
+    "year": 2026,
+    "tmdb_id": 1824685
   },
   {
     "title": "¿Quién mató a Tía Roo (Castellano) Terror/Thriller (1972)",
